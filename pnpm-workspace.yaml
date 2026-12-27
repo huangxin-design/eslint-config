@@ -7,10 +7,10 @@ allowBuilds:
 
 catalog:
   '@typescript-eslint/utils': '8.77.0'
-  '@williamthorsen/toolbelt.vitest': '0.14.0'
+  '@williamthorsen/toolbelt.vitest': '0.14.1'
   eslint: '10.17.0'
   eslint-plugin-n: '18.6.0'
-  readyup: '0.47.4'
+  readyup: '0.47.5'
   typescript: '6.0.3'
   typescript-eslint: '8.77.0'
   vitest: '5.1.2'
